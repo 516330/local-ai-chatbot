@@ -21,6 +21,14 @@ service, and no internet connection are required once the model is downloaded.
 - Qwen2.5 7B (default open-source model)
 - `urllib` and `json` from the standard library
 
+## System requirements
+
+- **Model:** Qwen2.5 7B Instruct (open-source, Apache 2.0), served by Ollama
+- **Quantized size:** about 4.7 GB (Q4)
+- **Context window:** 32,768 tokens
+- **Memory:** 8 GB RAM minimum, 16 GB recommended
+- **Platforms:** Windows, macOS, and Linux; a GPU is not required (it runs on CPU)
+
 ## Prerequisites
 
 1. Install [Ollama](https://ollama/download) for your operating system.
